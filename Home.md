@@ -1,1 +1,1 @@
-Please see the [A* page](https://github.com/entangledloops/heuristicSearch/wiki/A*) for now, which explains details of a fundamental heuristic search algorithm.
+Please see the [A*](https://github.com/entangledloops/heuristicSearch/wiki/A*) page for now, which explains details of a fundamental heuristic search algorithm.
