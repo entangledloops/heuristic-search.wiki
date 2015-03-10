@@ -3,6 +3,7 @@
 - [Performance & Complexity](#performance--complexity)
 - [Demos and Further Reading](#demos-and-further-reading)
 
+_Please note that I originally contributed this article at the gdxAI project, where a mirror can be found [here](https://github.com/libgdx/gdx-ai/wiki/A%2A)._
 
 ## Introduction ##
 A* is a fundamental heuristic search algorithm for finding a path through a graph. Originally described in 1968, it has undergone many domain- and use-dependent improvements since its initial publication. Users unfamiliar with AI and specifically search-related terminology are encouraged to push through the technical-sounding definitions that are outlined next, as it is followed by a friendlier breakdown and discussion.
