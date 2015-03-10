@@ -1,1 +1,1 @@
-Welcome to the heuristicSearch wiki!
+Please see the [A* Background](https://github.com/entangledloops/heuristicSearch/wiki/A*-Background) page for now, which explains details of a fundamental heuristic search algorithm.
