@@ -16,9 +16,9 @@ In a game, the discrete graph is almost always a pre-sized grid applied over a 2
 
 A* is **not** inherently a multi-agent path-finding algorithm. Multi-agent path-planning is a separate, more complex topic that requires discussion of stochastic processes and reliability of the available information. Other algorithms and adaptations of A* exist specifically for handling those situations.
 
-A* is only guaranteed to find the _shortest possible path_ in a graph if two conditions are unquestionably met:
-- **Consistency** - A consistent heuristic never violates the [triangle inequality](https://en.wikipedia.org/wiki/Triangle_inequality). In laymen's terms, this means it never returns mutually incompatible distance estimates from two different nodes.
-- **Admissibility** - An admissible heuristic is **complete** and **optimal**. Respectively, these mean that
+A* is only guaranteed to find the _shortest possible path_ in a graph if two conditions are unquestionably met by the heuristic function:
+- **Consistency** - A consistent (**monotone**) heuristic never violates the [triangle inequality](https://en.wikipedia.org/wiki/Triangle_inequality). In laymen's terms, this means it never returns mutually incompatible distance estimates from two different nodes.
+- **Admissibility** - An admissible heuristic never overestimates the distance to the goal. It is both **complete** and **optimal**. Respectively, these mean that
     - if a path exists, it will be found, and
     - it will be the shortest path.
 
@@ -40,7 +40,7 @@ The **closed list** is an optional record of all expanded nodes. It is used to p
 The purpose of the heuristic function is to return an estimate of the distance from a node `n` to the goal node.  It is not expected to be (and shouldn't be) a perfect heuristic, meaning a function that knows the precise distance from any location to the goal. If a perfect heuristic were used--or for that matter, even existed--then the problem of search would be solved outright! That is, if you have a magic function that always knows the correct, true distance through the graph from any point, then there is no reason to search for a path in the first place. In that case, you could simply reverse engineer such a function and use it directly without needing A*. However, no such general heuristic is known, nor is likely to ever be known for all domains. The alternative is using a distance-estimator `h(n)`, and then making the best local decision possible at each point of the search.
 
 The exact heuristic function used will determine the output and could also affect the time complexity.
-For example, if a nonconsistent `h(n)` is chosen, the path returned is not guaranteed to be optimal. If a complex `h(n)` is used, then the time consumed at each call might bring A* to a grinding halt. The idea is to choose `h(n)` so that it is well-balanced and reflects the domain, while not draining too heavily on available resources. If is also possible to use multiple heuristics, although doing so effectively will not be discussed here.
+For example, if an inconsistent `h(n)` is chosen, the path returned is not guaranteed to be optimal. If a complex `h(n)` is used, then the time consumed at each call might bring A* to a grinding halt. The idea is to choose `h(n)` so that it is well-balanced and reflects the domain, while not draining too heavily on available resources. If is also possible to use multiple heuristics, although doing so effectively will not be discussed here.
 
 ##### Examples #####
 
@@ -66,7 +66,7 @@ Contrast this with a greedy approach, which would only look at `h(n)` before sel
 
 ![A-star search](http://www.entangledloops.com/img/greedy-solution-1.png)
 
-Here the dark green tile represents the start, red is the goal, grey are walls, blue are expanded nodes, and light green are nodes still on open. In the bottom left-hand corner some statistics can be seen. Notice that the this search returns the sub-optimal path, and also does so in more time than A*, which--on the same map--found the optimal solution of length 28.41 in 4.0000 ms.
+Here the dark green tile represents the start, red is the goal, grey are walls, blue are expanded nodes, and light green are nodes still on open. In the bottom left-hand corner some statistics can be seen. Notice that the this search returns the suboptimal path, and also does so in more time than an A* implementation that considers `g(n)`, which--on the same map--found the optimal solution of length 28.41 in 4.0000 ms.
 
 ### Pseudocode ###
 ![A* Pseudocode](http://www.entangledloops.com/img/a-star-pseudocode.png)
