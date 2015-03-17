@@ -70,7 +70,7 @@ First calculate the proportion of 0s and 1s in each prime factor separately, the
 
 #### Heuristic 3 ####
 
-Calculate the Hamming distance to the goal.
+Calculate the Hamming distance to the goal. Products that are shorter than the target are *not* first padded with leading 0s to the appropriate length.
 
 ## Experimental Results ##
 
