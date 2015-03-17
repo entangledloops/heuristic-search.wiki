@@ -40,7 +40,7 @@ The previous example is shown in familiar base 10 for clarity. The underlying op
 
 ![143 Tree Binary](http://www.entangledloops.com/img/143-tree-b2.png)
 
-Notice that the branching factor has decreased to a maximum of 4 (2^2) from 100 (10^2)! But to compensate, the depth has increased.
+Notice that the branching factor has decreased to a maximum of 4 (2^2) from 100 (10^2)! However, the appearance an advantage is illusory, as the the depth has increased to compensate.
 
 ## Constructing Useful Heuristics ##
 
