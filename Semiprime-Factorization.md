@@ -72,9 +72,13 @@ First calculate the proportion of 0s and 1s in each prime factor separately, the
 
 Calculate the Hamming distance to the goal. Products that are shorter than the target are *not* first padded with leading 0s to the appropriate length.
 
+#### Heuristic 4 ####
+
+Same as 3, except bias toward breadth-first behavior at the start.
+
 ## Experimental Results ##
 
-The best results on average, across several hundred million semiprimes, are produced by using a combination of all three heuristics, as shown below for the first 17,051 non-trivial semiprimes:
+Results below shown for the first 17,051 non-trivial semiprimes using only the first 3 heuristics:
 
 ![17051 Results](http://www.entangledloops.com/img/results-500-17051.png)
 
@@ -83,3 +87,9 @@ The points are labeled by their heuristic, with 0 indicating no heuristic (i.e. 
 Some deficiencies in the current implementation to consider:
 - The current implementation does not take into account the length of the partial factors, meaning that semi-depth-first behavior becomes apparent with longer semiprimes. A better heuristic would take this into account by initially expanding numerous starting branches outward until some ideal depth is reached.
 - The heuristics do not presently take into account the likelihood of particular factor branches based upon the normal distributions of the factors _themselves_. For example, suppose we are attempting to factor a large semiprime that consists almost entirely of 1s. What is the probability that both factors also consist entirely of 1s? According to the experimentally observed distributions of factors and their corresponding products, the probability of this is very slim.
+
+If we now add our 4th heuristic to the mix, we observe a dramatic improvement:
+
+![17051 Results](http://www.entangledloops.com/img/results-500-17051-2.png)
+
+Heuristic 4 is by far superior thus far. Currently I am experimenting with improving it further and will post results for many more semiprimes soon.
