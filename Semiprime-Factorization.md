@@ -13,7 +13,7 @@ For the remainder of this discussion, we will only be considering a subset of th
 
 ### Problem Statement ###
 
-**Given a semiprime number `s`, how quickly can you find its prime divisors `p` and `q`?**
+**Given a semiprime `s`, how quickly can you find its prime divisors `p` and `q`?**
 
 By definition, there must exist some prime numbers `p` and `q` such that `p * q = s`. We want to find either `p` and/or `q` quickly. Often these values represent the secret keys in security applications, and the inherent difficulty in rapidly factoring `s` is the basis of many modern cryptographic algorithms. Typically `s` is chosen to be a very large number, computed as the product of two near-equal length prime numbers. The hope is thatñdue to the problem's intractabilityñunwanted third parties cannot deduce the original factors quickly enough to break the encryption of a communication.
 
@@ -54,7 +54,7 @@ We can use these facts to construct multiple heuristics and, as we will see, com
 
 - Favor branches with approximately equal-length factors.
 - Favor branches that maintain the expected binary distribution of factors.
-- Favor branches whose current partial product has the smallest [Hamming distance].(https://en.wikipedia.org/wiki/Hamming_distance) from the goal
+- Favor branches whose current partial product has the smallest [Hamming distance](https://en.wikipedia.org/wiki/Hamming_distance) from the goal
 
 The final metric listed simply measures the number of differences between the currently produced product and the goal. For example, if the goal is `10101001` (169 = 13 * 13) and the current product is `1101001`, then the hamming distance = 2. This follows from the difference in length and value in the most significant digit place.
 
@@ -74,4 +74,8 @@ Calculate the Hamming distance to the goal.
 
 ## Experimental Results ##
 
-The best results on average, across several hundred million semiprimes, are produced by using a combination of all three heuristics, as shown below.
+The best results on average, across several hundred million semiprimes, are produced by using a combination of all three heuristics, as shown below for the first 17,051 non-trivial semiprimes:
+
+![17051 Results](http://www.entangledloops.com/img/results-500-17051.png)
+
+The points are labeled by their heuristic, with 0 indicating no heuristic (i.e. breadth-first search). As we can see, heuristic 2 appears to be a dud, while the best performance is obtained through a combination of heuristics 1 and 3 combined.
