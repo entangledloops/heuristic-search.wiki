@@ -78,4 +78,8 @@ The best results on average, across several hundred million semiprimes, are prod
 
 ![17051 Results](http://www.entangledloops.com/img/results-500-17051.png)
 
-The points are labeled by their heuristic, with 0 indicating no heuristic (i.e. breadth-first search). As we can see, heuristic 2 appears to be a dud, while the best performance is obtained through a combination of heuristics 1 and 3 combined.
+The points are labeled by their heuristic, with 0 indicating no heuristic (i.e. breadth-first search). As we can see, heuristic 2 appears to be a dud, while the best performance was obtained through heuristic 3.
+
+Some deficiencies in the current implementation to consider:
+- The current implementation does not take into account the length of the partial factors, meaning that semi-depth-first behavior becomes apparent with longer semiprimes. A better heuristic would take this into account by initially expanding numerous starting branches outward until some ideal depth is reached.
+- The heuristics do not presently take into account the likelihood of particular factor branches based upon the normal distributions of the factors _themselves_. For example, suppose we are attempting to factor a large semiprime that consists almost entirely of 1s. What is the probability that both factors also consist entirely of 1s? According to the experimentally observed distributions of factors and their corresponding products, the probability of this is very slim.
