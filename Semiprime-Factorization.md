@@ -40,7 +40,7 @@ The previous example is shown in familiar base 10 for clarity. The underlying op
 
 ![143 Tree Binary](http://www.entangledloops.com/img/143-tree-b2.png)
 
-Notice that the branching factor has decreased to a maximum of 4 (2^2) from 100 (10^2)! However, the appearance an advantage is illusory, as the the depth has increased to compensate.
+Notice that the branching factor has decreased to a maximum of 4 (2^2) from 100 (10^2)! Even more, the true branching factor is only 2, because in practice only 2 branches can possibly produce the desired value. However, the appearance of an advantage is illusory, as the the depth has increased to compensate.
 
 ## Constructing Useful Heuristics ##
 
@@ -54,7 +54,7 @@ We can use these facts to construct multiple heuristics and, as we will see, com
 
 - Favor branches with approximately equal-length factors.
 - Favor branches that maintain the expected binary distribution of factors.
-- Favor branches whose current partial product has the smallest [Hamming distance](https://en.wikipedia.org/wiki/Hamming_distance) from the goal
+- Favor branches whose current partial product has the smallest [Hamming distance](https://en.wikipedia.org/wiki/Hamming_distance) from the goal.
 
 The final metric listed simply measures the number of differences between the currently produced product and the goal. For example, if the goal is `10101001` (169 = 13 * 13) and the current product is `1101001`, then the hamming distance = 2. This follows from the difference in length and value in the most significant digit place.
 
