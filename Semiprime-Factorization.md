@@ -15,7 +15,7 @@ For the remainder of this discussion, we will only be considering a subset of th
 
 **Given a semiprime `s`, how quickly can you find its prime divisors `p` and `q`?**
 
-By definition, there must exist some prime numbers `p` and `q` such that `p * q = s`. We want to find either `p` and/or `q` quickly. Often these values represent the secret keys in security applications, and the inherent difficulty in rapidly factoring `s` is the basis of many modern cryptographic algorithms. Typically `s` is chosen to be a very large number, computed as the product of two near-equal length prime numbers. The hope is thatñdue to the problem's intractabilityñunwanted third parties cannot deduce the original factors quickly enough to break the encryption of a communication.
+By definition, there must exist some prime numbers `p` and `q` such that `p * q = s`. We want to find either `p` and/or `q` quickly. Often these values represent the secret keys in security applications, and the inherent difficulty in rapidly factoring `s` is the basis of many modern cryptographic algorithms. Typically `s` is chosen to be a very large number, computed as the product of two near-equal length prime numbers. The hope is that&mdash;due to the problem's intractability&mdash;unwanted third parties cannot deduce the original factors quickly enough to break the encryption of a communication.
 
 ## Heuristic Search Approach ##
 
