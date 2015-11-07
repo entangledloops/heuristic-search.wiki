@@ -24,9 +24,9 @@ Not all numbers have factors. For example, `7`, `11`, `13`, and `41` do not have
 - Example: `7 * 5 = 35`. The number `35` is a composite number because it can be rewritten as `7 * 5`.
 - Example: `6 * 4 = 24`. Although `24` is a composite number that can indeed be broken into `6` and `4` (and yes, they are technically factors), we can do even better. (Maybe you realized that `12 * 2` is also `24`&mdash;a sort of mathematical "hint" that there is a better solution available.) 
 
-The process of finding a number's prime factors is called **factorization**. On this website, in my research, and in the general world of mathematics, we are only interested in **prime factors**. Why? Because they can't be broken down any further, and so we think of them as being the building blocks. The primes are like the foundation that the composite numbers are built from. Notice that `4`, `6`, and `12` are not prime, they are composite because `2 * 2 = 4`, and `2 * 2 * 3 = 12`, and so forth. Therefore, the "true" or interesting factorization of `24`&mdash;the *prime factorization*&mdash;is: `2 * 2 * 2 * 3 = 24`, which is more interesting because it cannot be further broken down.
+The process of finding a number's prime factors is called **factorization**. On this website, in my research, and in the general world of mathematics, we are only interested in **prime factors**. Why? Because they can't be broken down any further, and so we think of them as being the building blocks. The primes are like the foundation that composite numbers are built from. Notice that `4`, `6`, and `12` are not prime, they are composite because `2 * 2 = 4`, and `2 * 2 * 3 = 12`, and so forth. Therefore, the "true" or interesting factorization of `24`&mdash;the *prime factorization*&mdash;is: `2 * 2 * 2 * 3 = 24`, which is more interesting because it cannot be further broken down.
 
-Now you know that if somebody gives you a number, it may or may not have factors. That is, it is either a prime or a composite number. That's it; there is no other kind of number to worry about.
+Now you've learned that when somebody on the street hands you piece of paper with a number scribbled on it, it's either prime or composite. That is, it has zero factors or it has some. That's it; there is no other kind of number to worry about.
 
 ### Other numbers to worry about ###
 
