@@ -72,7 +72,7 @@ Let's look at an example:
 
 ![143 Tree](http://www.entangledloops.com/img/143-tree-b10.png)
 
-We repeat this process until we eventually multiply two of our partially constructed factors together and reach our desired goal. In this case, we would reach `...11 * ...13 = 143`, and we would suddenly realize we don't need the `...` anymore. Hooray!
+We repeat this process until we eventually multiply two of our partially constructed factors together and reach our desired goal. In this case, we would reach `...11 * ...13 = 143`, and suddenly realize we don't need the `...` anymore. Hooray!
 
 ### Why are you doing this, again? ###
 
