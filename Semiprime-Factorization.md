@@ -4,6 +4,8 @@
 - [Experimental Results](#experimental-results)
 - [Okay, I'm ready to help!](#okay-im-ready-to-help)
 
+**If you're not really a "math person", there is [another version](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization---%22I-don't-math%22-edition) of this page available, just for you!**
+
 ## Introduction ##
 
 Rapid semiprime factorization is an open problem that sits neatly between mathematics and computer science. It is an interesting problem for a number of reasons, including its simplicity to understand and its importance in both [cryptography](https://en.wikipedia.org/wiki/Cryptography) and [number theory](https://en.wikipedia.org/wiki/Number_theory). First we will discuss the problem itself, and then present some novel results that use heuristic search techniques.
