@@ -56,7 +56,7 @@ Now you can see why there's at least one practical reason to factor semiprime nu
 
 ### How to factor semiprimes ###
 
-A bunch of different techniques have been developed and I'm not going to explain any of those; we're only going to look at my technique. Sorry about that! But not only would that exhaust me (and you), but this page would so long you wouldn't have started reading it.
+A bunch of different techniques have been developed and I'm not going to explain any of those; we're only going to look at my technique; sorry about that! But not only would that exhaust me (and you), but this page would so long you wouldn't have started reading it.
 
 Here is my idea in a nutshell: 
 
