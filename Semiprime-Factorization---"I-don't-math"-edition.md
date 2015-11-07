@@ -68,11 +68,11 @@ Let's look at an example:
 
 - Suppose you want to factor our old friend `143`. Let's pretend that `143` looks soooo big to you, that you'll just never be able to guess that it's `11 * 13`. (If you want, pick your own custom-made semiprime instead of `143`, it doesn't make any difference.)
 - Now that we've agreed `143` is so big that guessing is out of the question, we'll instead start by "building" a tree of possible factors out of the information available.
-- Let's notice that the number `143` ends in a `3`. This is useful, because it means that its two factors must either be: `...1 * ...3 = 143` **or** `...7 * ...9 = 143`. Right? Right. (Because `7 * 9 = 63`, so we'd have written a `3` in the first place and carried the `6` over.) So you can see that the first **node** in the tree has two **edges** (or branches):
+- Notice that the number `143` ends in a `3`. This is useful, because it means that its two factors must either be: `...1 * ...3 = 143` **or** `...7 * ...9 = 143`. Right? Right. (Because `7 * 9 = 63`, so we'd have written a `3` in the first place and carried the `6` over.) So you can see that the first **node** in the tree has two **edges** (or branches):
 
 ![143 Tree](http://www.entangledloops.com/img/143-tree-b10.png)
 
-And we repeat this process until we eventually multiply two of our partially constructed factors together and reach our desired goal. In this case, we would reach `...11 * ...13 = 143`, and we would suddenly realize we don't need the `...` anymore. Hooray!
+We repeat this process until we eventually multiply two of our partially constructed factors together and reach our desired goal. In this case, we would reach `...11 * ...13 = 143`, and we would suddenly realize we don't need the `...` anymore. Hooray!
 
 ### Why are you doing this, again? ###
 
