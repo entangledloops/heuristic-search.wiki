@@ -2,6 +2,7 @@
 - [Heuristic Search Approach](#heuristic-search-approach)
 - [Constructing Useful Heuristics](#constructing-useful-heuristics)
 - [Experimental Results](#experimental-results)
+- [Neat Plots](#neat-plots)
 - [Okay, I'm ready to help!](#okay-im-ready-to-help)
 
 **If you're not really a "math person", there is [another version](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization---%22I-don't-math%22-edition) of this page available, just for you!**
@@ -96,6 +97,26 @@ If we now add our 4th heuristic to the mix, we observe a dramatic improvement:
 ![17051 Results](http://www.entangledloops.com/img/results-500-17051-2.png)
 
 Heuristic 4 is by far superior thus far. Currently I am experimenting with improving it further and will post results for many more semiprimes soon.
+
+### Neat Plots ###
+
+What happens if we calculate the proportion of 0s / 1s in 2 prime factors, and then compare it to the resulting semiprime's distribution? Here's a plot for the first 3 million semiprimes:
+
+![3 Million Semiprimes](http://www.entangledloops.com/img/semiprime/p-to-sp-3-mil.png)
+
+Neat, right? Now what happens if we pad the prime numbers with 0s to match the length of their output semiprime? Here's a plot of the first 1.1 million:
+
+![1.1 Million Padded Semiprimes](http://www.entangledloops.com/img/semiprime/padded-p-to-sp-1.1-mil.png)
+
+You probably noticed some distinct gaps in those plots. Remember that since we are only looking at particular starting points (primes), there are only so many discrete values possible when we take fractions. So gaps are to be expected. However, there does appear to be a more interesting pattern happening here.
+
+If we take the original plot of primes to semiprimes, but instead look at it in 3 dimensions (axis = p, q, and p*q), then we see something more regular:
+
+![1.1 Million Semiprimes in 3D](http://www.entangledloops.com/img/semiprime/3d-padded.png)
+
+These pictures struck me as reminiscent of a familiar Linux screen saver that renders triangular fractals, which makes me wonder about some deep relationship between the two:
+
+![Linux Screensaver](http://www.entangledloops.com/img/semiprime/cubic-grid.png)
 
 ### Okay, I'm ready to help! ###
 
