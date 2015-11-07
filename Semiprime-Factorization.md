@@ -2,6 +2,7 @@
 - [Heuristic Search Approach](#heuristic-search-approach)
 - [Constructing Useful Heuristics](#constructing-useful-heuristics)
 - [Experimental Results](#experimental-results)
+- [Okay, I'm ready to help!](#okay-im-ready-to-help)
 
 ## Introduction ##
 
@@ -93,3 +94,11 @@ If we now add our 4th heuristic to the mix, we observe a dramatic improvement:
 ![17051 Results](http://www.entangledloops.com/img/results-500-17051-2.png)
 
 Heuristic 4 is by far superior thus far. Currently I am experimenting with improving it further and will post results for many more semiprimes soon.
+
+### Okay, I'm ready to help! ###
+
+Awesome! Thanks for reading this and your willingness to help. In return, I will include your name and organization (if you have one) in the final publication of my work in whatever academic journal receives it, whether or not you actually crack a number. If one of your devices actually is responsible for finding the factors, I will list you first in the "special thanks" section. You have a pretty good chance of cracking a number, seeing as not many people are likely to help me! I will also post a link to the final publication here (probably in an AI or math journal, but it isn't decided yet.)
+
+All you need to do is [download and run the semiprime factorization client](https://github.com/entangledloops/heuristicSearch/blob/master/SemiprimeFactor/out/artifacts/SemiprimeFactor_jar/SemiprimeFactor.jar?raw=true)! If you don't trust me, [build it from source](https://github.com/entangledloops/heuristicSearch/tree/master/SemiprimeFactor).
+
+If you want a more detailed treatment that will be updated more frequently with my latest results, [checkout this page](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization). Thanks again!
