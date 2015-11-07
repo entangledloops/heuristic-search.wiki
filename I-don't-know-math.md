@@ -82,6 +82,6 @@ Because it's interesting to me, and there is [a list](https://en.wikipedia.org/w
 
 Awesome! Thanks for reading this and your willingness to help. In return, I will include your name and organization (if you have one) in the final publication of my work in whatever academic journal receives it, whether or not you actually crack a number. If one of your devices actually is responsible for finding the factors, I will list you first in the "special thanks" section. You have a pretty good chance of cracking a number, seeing as not many people are likely to help me! I will also post a link to the final publication here (probably in an AI or math journal, but it isn't decided yet.)
 
-All you need to do is [download the semiprime factorization client](http://www.entangledloops.com/files/ClientGui.jar)!
+All you need to do is [download the semiprime factorization client](http://www.entangledloops.com/files/ClientGui.jar)! **Check back soon for public release**
 
 If you want a more detailed treatment that will be updated more frequently with my latest results, [checkout this page](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization). Thanks again!
