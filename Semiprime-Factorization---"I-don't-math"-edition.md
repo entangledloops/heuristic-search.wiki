@@ -1,14 +1,16 @@
 ## What is Semiprime Factorization? ##
 
-**DISCLAIMER:**
-
-**All claims and discussion concerning numbers on this website are restricted to the whole numbers only! This project treats decimals like alternative medicine&mdash;they don't exist and we aren't interested in them.**
-
 - [A brief refresher](#a-brief-refresher)
 - [Other numbers to worry about](#other-numbers-to-worry-about)
 - [How to factor semiprimes](#how-to-factor-semiprimes)
 - [Why are you doing this?](#why-are-you-doing-this)
 - [Okay, I'm ready to help!](#okay-im-ready-to-help)
+
+**If you consider yourself a "math person", there is [a more congenial version](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization) of this page available, just for you!**
+
+DISCLAIMER:
+
+All claims and discussion concerning numbers on this website are restricted to the whole numbers only! This project treats decimals like alternative medicine&mdash;they don't exist and we aren't interested in them.
 
 ### A brief refresher ###
 
