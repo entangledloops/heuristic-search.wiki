@@ -7,7 +7,7 @@
 - [A brief refresher](#a-brief-refresher)
 - [Other numbers to worry about](#other-numbers-to-worry-about)
 - [How to factor semiprimes](#how-to-factor-semiprimes)
-- [Why are you doing this, again?](#why-are-you-doing-this-again)
+- [Why are you doing this?](#why-are-you-doing-this)
 - [Okay, I'm ready to help!](#okay-im-ready-to-help)
 
 ### A brief refresher ###
@@ -74,7 +74,7 @@ Let's look at an example:
 
 We repeat this process until we eventually multiply two of our partially constructed factors together and reach our desired goal. In this case, we would reach `...11 * ...13 = 143`, and suddenly realize we don't need the `...` anymore. Hooray!
 
-### Why are you doing this, again? ###
+### Why are you doing this? ###
 
 Because it's interesting to me, and there is [a list](https://en.wikipedia.org/wiki/RSA_numbers) of never-before-factored semiprime numbers that I would like to try and tackle. [RSA Security](https://en.wikipedia.org/wiki/RSA_Security) used to pay $$$ if you found the listed semiprimes' factors, but sadly that part is over. However, I'm still interested in this problem and would like to try my technique (which is really called **heuristic search**. You can find somewhat technical definition [here](http://artint.info/html/ArtInt_56.html), and you can find my explanation of the most popular use-case, known as A-star [here](https://github.com/entangledloops/heuristicSearch/wiki/A*)).
 
