@@ -28,7 +28,7 @@ Not all numbers have factors. For example, `7`, `11`, `13`, and `41` do not have
 
 The process of finding a number's prime factors is called **factorization**. On this website, in my research, and in the general world of mathematics, we are only interested in **prime factors**. Why? Because they can't be broken down any further, and so we think of them as being the building blocks. The primes are like the foundation that composite numbers are built from. Notice that `4`, `6`, and `12` are not prime, they are composite because `2 * 2 = 4`, and `2 * 2 * 3 = 12`, and so forth. Therefore, the "true" or interesting factorization of `24`&mdash;the *prime factorization*&mdash;is: `2 * 2 * 2 * 3 = 24`, which is more interesting because it cannot be further broken down.
 
-Now you've learned that when somebody on the street hands you piece of paper with a number scribbled on it, it's either prime or composite. That is, it has either zero factors or it has some factors. That's it; there is no other kind of number to worry about.
+Now you've learned that when somebody on the street hands you piece of paper with a number scribbled on it, it's either prime or composite. It has either zero factors or it has some factors. That's it; there is no other kind of number to worry about.
 
 ### Other numbers to worry about ###
 
