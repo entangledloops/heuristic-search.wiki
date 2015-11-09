@@ -78,7 +78,7 @@ We repeat this process until we eventually multiply two of our partially constru
 
 ### Why are you doing this? ###
 
-Because it's interesting to me, and there is [a list](https://en.wikipedia.org/wiki/RSA_numbers) of never-before-factored semiprime numbers that I would like to try and tackle. [RSA Security](https://en.wikipedia.org/wiki/RSA_Security) used to pay $$$ if you found the listed semiprimes' factors, but sadly that part is over. However, I'm still interested in this problem and would like to try my technique (which is really called **heuristic search**. You can find somewhat technical definition [here](http://artint.info/html/ArtInt_56.html), and you can find my explanation of the most popular use-case, known as A-star [here](https://github.com/entangledloops/heuristicSearch/wiki/A*)).
+Because it's interesting to me, and there is [a list](https://en.wikipedia.org/wiki/RSA_numbers) of never-before-factored semiprime numbers that I would like to try and tackle. [RSA Security](https://en.wikipedia.org/wiki/RSA_Security) used to pay $$$ if you found the listed semiprimes' factors, but sadly that part is over. However, I'm still interested in this problem and would like to try my technique (which is really called **heuristic search**. You can find a somewhat technical definition [here](http://artint.info/html/ArtInt_56.html), and you can find my explanation of the most popular use-case, known as A-star [here](https://github.com/entangledloops/heuristicSearch/wiki/A*)).
 
 ### Okay, I'm ready to help! ###
 
