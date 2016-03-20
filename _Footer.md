@@ -1,0 +1,1 @@
+Thanks for reading about my research, and feel free to [pass along](http://www.entangledloops.com) any ideas!
