@@ -124,4 +124,4 @@ Awesome! Thanks for reading this and your willingness to help. In return, I will
 
 All you need to do is [download and run the semiprime factorization client](https://github.com/entangledloops/heuristicSearch/blob/master/SemiprimeFactor/SemiprimeClient.jar?raw=true)! If you don't trust me, [build it from source](https://github.com/entangledloops/heuristicSearch/tree/master/SemiprimeFactor).
 
-If you want a more detailed treatment that will be updated more frequently with my latest results, [checkout this page](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization). Thanks again!
+If you're already running the client, thanks again!
