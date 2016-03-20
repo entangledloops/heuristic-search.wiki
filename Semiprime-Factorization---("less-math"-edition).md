@@ -6,7 +6,7 @@
 - [Why are you doing this?](#why-are-you-doing-this)
 - [Okay, I'm ready to help!](#okay-im-ready-to-help)
 
-**If you consider yourself a "math person", there is [a more congenial version](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization) of this page available, just for you!**
+**If you want a fuller treatment, there is perhaps [a more congenial version](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization) available.**
 
 DISCLAIMER:
 
