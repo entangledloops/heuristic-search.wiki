@@ -5,7 +5,7 @@
 - [Neat Plots](#neat-plots)
 - [Okay, I'm ready to help!](#okay-im-ready-to-help)
 
-**If you're not really a "math person", there is [another version](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization---(%22less-math%22-edition)) of this page available**
+**If you're not really a "math person", there is [another version](https://github.com/entangledloops/heuristicSearch/wiki/Semiprime-Factorization---(%22less-math%22-edition)) of this page available.**
 
 ## Introduction ##
 
