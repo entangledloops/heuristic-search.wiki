@@ -21,4 +21,4 @@ A few other resources worth checking out:
 - [Stanford Page on A*](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
 - [MIT Page on A*](http://web.mit.edu/eranki/www/tutorials/search/)
 - [Heuristic Search Comes of Age](https://www.cs.cmu.edu/~maxim/files/searchcomesofage_aaai12_invitedpaper.pdf)
-- [UNH AI Group](http://unh-ai.pbworks.com/w/page/10440225/FrontPage), which has a strong current and historical background in the field
+- [UNH AI Group](http://unh-ai.pbworks.com/w/page/10440225/FrontPage)
