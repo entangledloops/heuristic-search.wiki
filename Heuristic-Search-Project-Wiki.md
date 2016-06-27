@@ -15,10 +15,10 @@ You may be familiar with its application in games, as it is often used to solve 
 You can read more right here by browsing the sidebar above. 
 A few other resources worth checking out:
 
+- [UNH AI Group](http://unh-ai.pbworks.com/w/page/10440225/FrontPage)
+- [Stanford Page on A*](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
+- [MIT Page on A*](http://web.mit.edu/eranki/www/tutorials/search/)
 - [Path Finding Visualizer](https://qiao.github.io/PathFinding.js/visual/)
 - [Free AI Book - Heuristic Search Segment](http://artint.info/html/ArtInt_56.html)
 - [Heuristic Search: Theory and Applications](http://www.amazon.com/Heuristic-Search-Applications-Stefan-Edelkamp/dp/0123725127/ref=sr_1_1?ie=UTF8&qid=1426535974&sr=8-1&keywords=heuristic+search)
-- [Stanford Page on A*](http://theory.stanford.edu/~amitp/GameProgramming/AStarComparison.html)
-- [MIT Page on A*](http://web.mit.edu/eranki/www/tutorials/search/)
 - [Heuristic Search Comes of Age](https://www.cs.cmu.edu/~maxim/files/searchcomesofage_aaai12_invitedpaper.pdf)
-- [UNH AI Group](http://unh-ai.pbworks.com/w/page/10440225/FrontPage)
