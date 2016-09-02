@@ -51,8 +51,8 @@ Notice that the branching factor has decreased to a maximum of 4 (2^2) from 100 
 Let's recall our goal is to somehow choose the correct possible-factors-branch to follow, given that we are provided with a semiprime number. Since the distribution of digits within any of the potential prime factors is random, it follows that the distribution within the product semiprime is also random. However, there is some information that we can leverage to our advantage:
 
 1. Semiprime numbers used in security applications are approximately the same bit-length.
-1. The distribution of digits in prime numbers obeys a [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution). That is, the distribution of 0s and 1s tends to be 50/50.
-1. The distribution of digits in semiprime numbers obeys a normal distribution.
+1. The distribution of digits in prime numbers obeys a [uniform distribution](https://en.wikipedia.org/wiki/Uniform_distribution_(continuous)). That is, the distribution of 0s and 1s tends to be 50/50.
+1. The distribution of digits in semiprime numbers obeys a [normal distribution](https://en.wikipedia.org/wiki/Normal_distribution).
 
 We can use these facts to construct multiple heuristics and, as we will see, combine them to produce a heuristic function superior to any of the individual heuristics. Our heuristic guides are therefore constructed according to the following basic principles:
 
